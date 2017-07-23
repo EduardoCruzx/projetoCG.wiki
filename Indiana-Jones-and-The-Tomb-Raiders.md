@@ -20,8 +20,8 @@ Por meio do teclado, o jogador pode realizar essa movimentação. Movendo o mous
 Uma segunda funcionalidade é a troca de câmeras, em que o jogador pode definir quais das três câmeras disponíveis utilizar (sendo uma para a sua movimentação, e as outras duas apenas para visualização da cena).
 
 A terceira funcionalidade é a música ambiente, trilha sonora do jogo: a música tema principal dos filmes Indiana Jones.
-
-
+  
+  
 # Desenvolvimento do Projeto
 
 ### Implementação geral e Bibliotecas:
