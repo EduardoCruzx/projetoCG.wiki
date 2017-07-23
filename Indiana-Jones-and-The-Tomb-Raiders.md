@@ -40,4 +40,16 @@ Durante as 5 fases iniciais, todos os membros desenvolveram igualmente as funcio
 
 As nossas maiores dificuldades foram em aprender o funcionamento e a utilização da biblioteca WebGl e no fim conseguir criar um projeto coeso, que fosse plausível. Uma segunda dificuldade esteve em abstrair os conceitos passados em aula e passá-los para a lógica especificada em cada fase.
 
-Durante todo o semestre, a cada funcionalidade e conceito aprendido, mudamos as nossas ideias iniciais, adicionando novas ideias e excluindo ideias mais complexas ou desnecessárias.
+Durante todo o semestre, a cada funcionalidade e conceito aprendido, mudamos as nossas ideias iniciais, adicionando novas ideias e excluindo ou aprimorando ideias mais complexas ou desnecessárias.
+
+# Manual de utilização
+
+### Arquivo
+
+O projeto foi desenvolvido para ser multiplataforma. Para executa-lo, basta ter um browser e abrir o arquivo [index.html](https://github.com/EduardoCruzx/projetoCG/blob/master/index.html), na pasta raíz do repositório. 
+
+Como a aplicação carrega arquivos externos (os objetos, texturas, etc), dependendo das restrições de segurança do navegador, ele pode impedir que a aplicação seja executada. A melhor solução é rodar um servidor local na pasta do projeto, e acessar o arquivo pelo servidor. Uma outra solução (menos segura) é alterar as configurações de segurança do seu navegador. 
+
+### Gameplay
+
+O jogo 
