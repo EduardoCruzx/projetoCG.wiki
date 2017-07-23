@@ -6,7 +6,8 @@ Este repositório é o projeto final da Disciplina de Computação Gráfica, do 
 
 Como tema, pensamos em fazer algo como uma mistura da série de filmes Indiana Jones com a série de jogos Tomb Raider. Tivemos a ideia de criar uma cena como se fosse de um videogame com uma caverna ou tumba de pedra com um tesouro, algum inimigo, e uma câmera simulando o personagem jogável deste game.
 
-Definimos como objetivos: a criação de uma salão quadrado, representando a caverna; disposição de quatro estátuas de ouro, para preencher a caverna; um diamante como tesouro, em cima de uma caixa ou baú; meios para que o usuário possa controlar o seu personagem; uma música de trilha sonora para o jogo; um inimigo sobrenatural, no caso um esqueleto, com um layout mesclando Minecraft e Lego.  
+Definimos como objetivos: a criação de uma salão quadrado, representando a caverna; disposição de quatro estátuas de ouro, para preencher a caverna; um diamante como tesouro, em cima de uma caixa ou baú; meios para que o usuário possa controlar o seu personagem; uma música de trilha sonora para o jogo; um inimigo sobrenatural, no caso um esqueleto, com um layout mesclando Minecraft e Lego. 
+ 
 Bônus: Na fase final pensamos em utilizar chamas para decorar o ambiente.
 
 ### Funcionalidades
@@ -34,3 +35,9 @@ A ideia geral do [exemplo](https://threejs.org/examples/#misc_controls_pointerlo
 A teoria, o tema e os métodos a serem implementados em cada fase, foram discutidos informalmente entre os membros do grupo através de conversas pessoais e discussões em grupo de mensagens no Facebook criado para o projeto. 
 
 Durante as 5 fases iniciais, todos os membros desenvolveram igualmente as funcionalidades requisitadas. Na fase final, como o aluno Eduardo possuía uma maior facilidade com JavaScript, ele ficou a frente da implementação, com auxílio dos outros dois membros.
+
+### Dificuldades Encontradas:
+
+As nossas maiores dificuldades foram em aprender o funcionamento e a utilização da biblioteca WebGl e no fim conseguir criar um projeto coeso, que fosse plausível. Uma segunda dificuldade esteve em abstrair os conceitos passados em aula e passá-los para a lógica especificada em cada fase.
+
+Durante todo o semestre, a cada funcionalidade e conceito aprendido, mudamos as nossas ideias iniciais, adicionando novas ideias e excluindo ideias mais complexas ou desnecessárias.
