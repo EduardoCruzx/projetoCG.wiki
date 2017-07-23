@@ -6,7 +6,8 @@ Este repositório é o projeto final da Disciplina de Computação Gráfica, do 
 
 Como tema, pensamos em fazer algo como uma mistura da série de filmes Indiana Jones com a série de jogos Tomb Raider. Tivemos a ideia de criar uma cena como se fosse de um videogame com uma caverna ou tumba de pedra com um tesouro, algum inimigo, e uma câmera simulando o personagem jogável deste game.
 
-Definimos como objetivos: a criação de uma salão quadrado, representando a caverna; disposição de quatro estátuas de ouro, para preencher a caverna; um diamante como tesouro, em cima de uma caixa ou baú; chamas para decorar o ambiente; meios para que o usuário possa controlar o seu personagem; uma música de trilha sonora para o jogo; um inimigo sobrenatural, no caso um esqueleto, com um layout mesclando Minecraft e Lego.
+Definimos como objetivos: a criação de uma salão quadrado, representando a caverna; disposição de quatro estátuas de ouro, para preencher a caverna; um diamante como tesouro, em cima de uma caixa ou baú; meios para que o usuário possa controlar o seu personagem; uma música de trilha sonora para o jogo; um inimigo sobrenatural, no caso um esqueleto, com um layout mesclando Minecraft e Lego.  
+Bônus: Na fase final pensamos em utilizar chamas para decorar o ambiente.
 
 ### Funcionalidades
 
@@ -15,9 +16,20 @@ Por meio do teclado, o jogador pode realizar essa movimentação. Movendo o mous
 
 Uma segunda funcionalidade é a troca de câmeras, em que o jogador pode definir quais das três câmeras disponíveis utilizar (sendo uma para a sua movimentação, e as outras duas apenas para visualização da cena).
 
+A terceira funcionalidade é a música ambiente, trilha sonora do jogo: a música tema principal dos filmes Indiana Jones.
+
 # Desenvolvimento do Projeto
 
-###Divisão de Tarefas
+### Implementação geral e Bibliotecas
+
+No geral, o projeto foi desenvolvido utilizando WebGL, com o auxílio da biblioteca THREE, do site [threejs.org](http://threejs.org), mas buscando utilizar sempre os conceitos aprendidos em sala de aula. 
+
+Também utilizamos:  
+
+Uma biblioteca especializada para as [chamas](https://github.com/yomotsu/VolumetricFire).  
+A ideia geral do [exemplo](https://threejs.org/examples/#misc_controls_pointerlock) de controle do Threejs, para a movimentação do personagem.
+
+### Divisão de Tarefas
 
 A teoria, o tema e os métodos a serem implementados em cada fase, foram discutidos informalmente entre os membros do grupo através de conversas pessoais e discussões em grupo de mensagens no Facebook criado para o projeto. 
 
