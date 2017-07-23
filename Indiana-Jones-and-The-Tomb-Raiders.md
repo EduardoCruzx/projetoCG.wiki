@@ -2,6 +2,8 @@
 
 Este repositório é o projeto final da Disciplina de Computação Gráfica, do curso BCC-So 2017/1, da UFSCar Sorocaba. Desenvolvido pelos alunos Eduardo Rodrigues da Cruz, Gabriel Piovani e João Francisco de Paula.
 
+![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/game.png)
+
 ### Tema e Objetivos:
 
 Como tema, pensamos em fazer algo como uma mistura da série de filmes Indiana Jones com a série de jogos Tomb Raider. Tivemos a ideia de criar uma cena como se fosse de um videogame com uma caverna ou tumba de pedra com um tesouro, algum inimigo, e uma câmera simulando o personagem jogável deste game.
@@ -54,6 +56,8 @@ Como a aplicação carrega arquivos externos (os objetos, texturas, etc), depend
 
 ### Gameplay:
 
+![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/main.png)
+
 - Use as teclas W-A-S-D para movimentar-se pela caverna.
 - Pressione a tecla ESPAÇO para pular. 
 - Mova o mouse para movimentar a visão do personagem e orientar o seu deslocamento pela caverna.
@@ -68,10 +72,19 @@ Como a aplicação carrega arquivos externos (os objetos, texturas, etc), depend
 
 Utilizamos dois objetos carregados de arquivos. 
 
-Um objeto na forma de um homem:
+Um objeto na forma de um homem:  
+
 ![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/homem.png)
 
-E outro na forma de uma mulher:
+E outro na forma de uma mulher:  
+
 ![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/mulher.png)
 
 Ambos para serem utilizados como representantes das estátuas de ouro, após a aplicação de texturas.
+
+#### Formas simples
+
+Utilizamos diversas formas simples. Cubo (a caixa embaixo do diamante), octaedro (o diamante), paralelepipedos (as paredes, o teto e o chão. Todos com texturas.  
+
+![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/diamond.png)
+
