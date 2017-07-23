@@ -62,9 +62,16 @@ Como a aplicação carrega arquivos externos (os objetos, texturas, etc), depend
 
 # Requisitos atendidos:
 
-###Básicos:
+### Básicos:
 
-#### - Objetos carregados de arquivos:
+#### Objetos carregados de arquivos:
 
-Utilizamos dois objetos carregados de arquivos. Um objeto na forma de um homem:
-![](/home/porperyus/projetoCG/img/Exec) e outro na forma de uma mulher. Ambos para serem utilizados como representantes das estátuas de ouro, após a aplicação de texturas.
+Utilizamos dois objetos carregados de arquivos. 
+
+Um objeto na forma de um homem:
+![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/homem.png)
+
+E outro na forma de uma mulher:
+![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/mulher.png)
+
+Ambos para serem utilizados como representantes das estátuas de ouro, após a aplicação de texturas.
