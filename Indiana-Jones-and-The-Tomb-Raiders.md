@@ -66,13 +66,11 @@ Como a aplicação carrega arquivos externos (os objetos, texturas, etc), depend
 
 # Requisitos atendidos:
 
-### Básicos:
+## Básicos:
 
 #### Objetos carregados de arquivos:
 
-Utilizamos dois objetos carregados de arquivos. 
-
-Um objeto na forma de um homem:  
+Utilizamos dois objetos carregados de arquivos. Um objeto na forma de um homem:  
 
 ![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/homem.png)
 
@@ -82,9 +80,76 @@ E outro na forma de uma mulher:
 
 Ambos para serem utilizados como representantes das estátuas de ouro, após a aplicação de texturas.
 
-#### Formas simples
+#### Formas simples:
 
 Utilizamos diversas formas simples. Cubo (a caixa embaixo do diamante), octaedro (o diamante), paralelepipedos (as paredes, o teto e o chão. Todos com texturas.  
 
 ![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/diamond.png)
 
+#### Cinco objetos no total:
+
+No total utilizamos mais que cinco objetos, sendo eles, no contexto da cena:
+- Duas estátuas femininas.
+- Duas estátuas masculinas.
+- Um diamante.
+- Uma caixa.
+- As 4 paredes, o teto e o chão.
+
+#### Movimentos distintos:
+
+O diamante faz:
+- Um movimento de rotação em torno do seu eixo y, girando no sentido horário. 
+- Um movimento de translação também no eixo y, subindo e descendo, sutilmente.
+
+A caveira faz:
+- Um movimento de rotação em torno do seu eixo y, dependendo de sua posição na Curva de Bézier, para dar a impressão de que anda sempre para frente.
+- Um movimento de translação, ao longo da Curva de Bézier.
+- Seus braços e e pernas também rotacionam, enquanto ele anda.
+
+Duas das câmeras se movimentam automaticamente, sempre olhando para paredes específicas, causando um movimento agradavel da tela, indo até certo ponto e voltando.
+
+#### Curva de Bézier:
+
+Como dito acima, a caveira anda seguindo a Curva de Bézier.  
+Fizemos uma curva invisível que começa fora da caverna, atravessa as paredes, passa a frente de uma das estátuas de ouro e termina também fora da caverna, tudo á altura do chão da caverna, para que a caveira não saia do chão.
+
+#### Texturas:
+
+Tanto nos objetos simples, quanto nos carregados de arquivos, todos os objetos em cena têm texturas carregadas de imagens nos formatos PNG ou JPG.
+
+#### Posições de câmera:
+
+Como dito acima, temos três posições de câmera distintas na cena.
+- Uma para que o jogador movimente seu personagem pela caverna, andando, pulando e olhando.
+- Duas fixas, olhando para paredes, uma movimentação automática e com ângulos e posições diferentes.
+
+#### Interação do usuário:
+
+Obs: Essa seção é uma cópia da "Gameplay".
+
+O usuário pode:
+- Usar as teclas W-A-S-D para movimentar-se pela caverna.
+- Pressionar a tecla ESPAÇO para pular. 
+- Mover o mouse para movimentar a visão do personagem e orientar o seu deslocamento pela caverna.
+- Clicar com o botão (esquerdo ou direito) do mouse para trocar de câmera.
+
+#### Objeto articulado:
+
+![](https://github.com/EduardoCruzx/projetoCG/blob/master/img/Exec/skull.png)
+
+Criamos um inimigo caveira, numa mistura de Lego com Minecraft, articulado, utilizando várias formas simples (cubos, cilindros e paralelepípedos). Unidas por meio da classe "group" da Threejs, que une vários objetos, nos permitindo configurar o boneco (como um grupo) a realizar os movimentos de translação e rotação, enquanto seus braços e pernas podem movem-se de forma relativa e independente.
+
+Utilizamos uma textura branca com aspecto envelhecido e rachaduras em todas as partes do boneco, com exceção da cabeça, onde aplicamos a imagem do rosto da caveira do Lego.
+
+Este boneco pode mexer as pernas e os braços na cena, enquanto anda automaticamente pela Curva de Bézier.
+
+## Extras:
+
+- Como requisitos extras, temos primeiramente, o fato de termos utilizado mais texturas, objetos, e câmeras do que o mínimo pedido.
+- A música, que inserimos para melhorar a experiência do usuário enquanto joga e para aumentar a imersão no tema (Indiana Jones e Tomb Raider).
+- O fogo, no qual utilizamos uma biblioteca a parte para inseri-lo na cena, melhorando o visual e a ambientação.
+- Detecção de colisão para a caveira:  
+    Colocamos a curva de bézier começando e terminando fora da caverna para criar o problema de a caveira atravessar a parede e sumir da cena, ao chegar ao começo ou ao final da curva.  
+    Para resolver isso, programamos a caveira, para ao chegar á uma posição limite (a parede), dar meia-volta, inverter o seu movimento e voltar seguindo a Curva de Bézier. Assim, ao bater na parede, voltar, ao invés de atravessá-la.
+
+Como possíveis continuações futuras, pensamos na implementação de detecção de colisão para os outros objetos e para o personagem jogável.
