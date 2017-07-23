@@ -19,6 +19,7 @@ Uma segunda funcionalidade é a troca de câmeras, em que o jogador pode definir
 
 A terceira funcionalidade é a música ambiente, trilha sonora do jogo: a música tema principal dos filmes Indiana Jones.
 
+
 # Desenvolvimento do Projeto
 
 ### Implementação geral e Bibliotecas
@@ -42,6 +43,7 @@ As nossas maiores dificuldades foram em aprender o funcionamento e a utilizaçã
 
 Durante todo o semestre, a cada funcionalidade e conceito aprendido, mudamos as nossas ideias iniciais, adicionando novas ideias e excluindo ou aprimorando ideias mais complexas ou desnecessárias.
 
+
 # Manual de utilização
 
 ### Arquivo
@@ -52,4 +54,8 @@ Como a aplicação carrega arquivos externos (os objetos, texturas, etc), depend
 
 ### Gameplay
 
-O jogo 
+- Use as teclas W-A-S-D para movimentar-se pela caverna.
+- Pressione a tecla ESPAÇO para pular. 
+- Mova o mouse para movimentar a visão do personagem e orientar o seu deslocamento pela caverna.
+- Clique com o botão (esquerdo ou direito) do mouse para trocar de câmera.
+
