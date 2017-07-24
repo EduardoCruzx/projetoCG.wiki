@@ -8,8 +8,9 @@ Este repositório é o projeto final da Disciplina de Computação Gráfica, do 
 
 Como tema, pensamos em fazer algo como uma mistura da série de filmes Indiana Jones com a série de jogos Tomb Raider. Tivemos a ideia de criar uma cena como se fosse de um videogame com uma caverna ou tumba de pedra com um tesouro, algum inimigo, e uma câmera simulando o personagem jogável deste game.
 
+O personagem entrou nessa caverna  para pegar o diamante, mas ao encostar na joia, uma armadilha foi acionada e a caverna se fechou, deixando o personagem preso.
+
 Definimos como objetivos: a criação de uma salão quadrado, representando a caverna; disposição de quatro estátuas de ouro, para preencher a caverna; um diamante como tesouro, em cima de uma caixa ou baú; meios para que o usuário possa controlar o seu personagem; uma música de trilha sonora para o jogo; um inimigo sobrenatural, no caso um esqueleto, com um layout mesclando Minecraft e Lego. 
- 
 Bônus: Na fase final pensamos em utilizar chamas para decorar o ambiente.
 
 ### Funcionalidades:
